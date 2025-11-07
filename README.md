@@ -1,5 +1,5 @@
 # Seasonal Retail Sales Forecasting using SARIMA  
-**By:** Divyansh Dwivedi & Padam Singh Meena  
+**By:** Padam Singh Meena
 
 ---
 
